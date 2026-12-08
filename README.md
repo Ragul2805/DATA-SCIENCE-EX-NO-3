@@ -44,7 +44,8 @@ We use this categorical data encoding technique when the features are nominal(do
 
 # CODING AND OUTPUT:
        # INCLUDE YOUR CODING AND OUTPUT SCREENSHOTS HERE
-       ```
+       
+  ```
 import pandas as pd
 import numpy as np
 import seaborn as sns
