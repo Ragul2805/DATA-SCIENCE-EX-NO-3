@@ -108,10 +108,12 @@ print(fare_data.skew())
 <img width="1233" height="722" alt="Screenshot 2026-12-08 150337" src="https://github.com/user-attachments/assets/ccfbd3b6-980a-4a21-904d-88f28115763d" />
 
 <img width="1101" height="733" alt="Screenshot 2026-12-08 150406" src="https://github.com/user-attachments/assets/e8263438-8b52-4d61-95f8-d03e2e735058" />
+
 ```
+
 # FEATURE ENCODING - TITANIC DATASET
 
-# Step 1: Import Libraries
+Step 1: Import Libraries
 import pandas as pd
 import seaborn as sns
 from sklearn.preprocessing import LabelEncoder, OrdinalEncoder
@@ -166,6 +168,7 @@ print(encoded_data[
 encoded_data.to_csv('titanic_encoded.csv', index=False)
 
 print("\nEncoded Dataset Saved Successfully!")
+
 ```
 <img width="1141" height="672" alt="Screenshot 2026-12-08 151136" src="https://github.com/user-attachments/assets/dbbf4a81-7a0f-42ef-9b4a-48d541bfa351" />
 
